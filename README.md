@@ -1,4 +1,4 @@
-# paradiSE Project: Enterprise Network Replication
+# paradise Project: Enterprise Network Replication (APRIL, 2024)
 
 This project is a complete simulation of the "paradiSE project" enterprise network, designed and built in Cisco Packet Tracer. It replicates the network infrastructure of two separate branches, a Main Office in Jakarta and a Branch Office in Bandung, complete with complex routing, security, and service configurations.
 
