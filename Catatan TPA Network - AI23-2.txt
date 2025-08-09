@@ -1,0 +1,15 @@
+BGP ToolKit -> Buat cek routing dari ISP sampe ke server punya Youtube, atau Google, dll itu melalui ini.
+(Border Gate Protocol)
+
+tracert [url]
+
+Buat ngecek hop dari request yang kita kirim untuk ngebuka internet. Setiap ip yang harus kita lewatin untuk bisa sampai ke url yang kita mau akses (simpelnya dia lompat lewat mana aja).
+
+Private IP Address (itu cuman bisa local)
+Public IP Address (bisa di access dari mana aja)
+
+Global IP Address (1 IP Address ini bisa digunakan untuk hosting banyak Web).
+
+Wildcard Mask (Kebalikannya dari Subnet Mask)
+	
+Link untuk notion (cek di notion aja beb) 
